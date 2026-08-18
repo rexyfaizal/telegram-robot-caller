@@ -1,0 +1,11 @@
+.git
+.gitignore
+
+*.exe
+*.log
+
+.env
+.env.*
+
+.vscode
+.idea

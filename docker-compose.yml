@@ -1,0 +1,15 @@
+services:
+  telegram-robot-caller:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: telegram-robot-caller
+
+    restart: unless-stopped
+
+    env_file:
+      - .env
+
+    environment:
+      TZ: Asia/Jakarta
