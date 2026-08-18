@@ -1,0 +1,30 @@
+﻿# Go build
+*.exe
+*.out
+*.test
+bin/
+tmp/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Database / backup
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+
+# Editor
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
